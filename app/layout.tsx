@@ -56,9 +56,6 @@ export const metadata: Metadata = {
     description: PAGE_SEO.home.description,
     images: [PAGE_SEO.home.ogImage],
   },
-  alternates: {
-    canonical: SITE_URL,
-  },
   verification: {
     other: {
       "facebook-domain-verification": "aa9h78aazssfthr69ntgl9uemnfqw2",
