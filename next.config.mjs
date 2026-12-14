@@ -106,7 +106,7 @@ const nextConfig = {
       { source: '/zibata/:path*', destination: '/campus/zibata', permanent: true },
 
       // ── Old general pages → home (no direct equivalent in new site) ──
-      { source: '/modelo-educativo', destination: '/', permanent: true },
+      { source: '/modelo-educativo', destination: '/modelo', permanent: true },
       { source: '/experiencias-internacionales', destination: '/', permanent: true },
       { source: '/grupos-representativos', destination: '/', permanent: true },
       { source: '/inscripcion', destination: '/', permanent: true },
@@ -163,8 +163,8 @@ const nextConfig = {
       { source: '/docs/escuela-privada-en-queretaro-con-kinder-primaria-y-secundaria', destination: '/informacion/escuela-privada-en-queretaro-con-kinder-primaria-y-secundaria', permanent: true },
       { source: '/docs/escuela-privada-cerca-del-refugio-queretaro', destination: '/informacion/escuela-privada-cerca-del-refugio-queretaro', permanent: true },
       { source: '/docs/private-bilingual-school-in-queretaro', destination: '/informacion/private-bilingual-school-in-queretaro', permanent: true },
-      // Catch-all for remaining /docs/* and /pdf/*
-      { source: '/docs/:path*', destination: '/', permanent: true },
+      // Catch-all for remaining /docs/* (→ the /informacion index) and /pdf/*
+      { source: '/docs/:path*', destination: '/informacion', permanent: true },
       { source: '/pdf/:path*', destination: '/', permanent: true },
       ...(BECAS_PUBLIC
         ? [
