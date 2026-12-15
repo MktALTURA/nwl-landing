@@ -82,8 +82,8 @@ const nextConfig = {
       { source: '/privacy', destination: '/aviso-de-privacidad', permanent: false },
 
       // Old copies of the notices under /images/Aviso de privacidad/ (Oct 2026) → current
-      // notices in /padres/<campus>/. Redirects run before public files, so old links get the
-      // before redirects). AVISO-PRIVACIDAD-NWL.pdf there was a one-page link index, not a notice.
+      // notices in /padres/<campus>/. The old files were deleted because Vercel serves public files
+      // before redirects. AVISO-PRIVACIDAD-NWL.pdf there was a one-page link index, not a notice.
       { source: '/images/Aviso de privacidad/AVISO-PRIVACIDAD-JURIQUILLA.pdf', destination: '/padres/juriquilla/AVISO-PRIVACIDAD-JURIQUILLA.pdf', permanent: false },
       { source: '/images/Aviso de privacidad/AVISO-PRIVACIDAD-MILENIO.pdf', destination: '/padres/milenio/AVISO-PRIVACIDAD-MILENIO.pdf', permanent: false },
       { source: '/images/Aviso de privacidad/AVISO-PRIVACIDAD-ZIBATA.pdf', destination: '/padres/zibata/AVISO-PRIVACIDAD-NWL.pdf', permanent: false },
