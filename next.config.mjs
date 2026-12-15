@@ -83,13 +83,13 @@ const nextConfig = {
 
       // Old copies of the notices under /images/Aviso de privacidad/ (Oct 2026) → current
       // notices in /padres/<campus>/. The old files were deleted because Vercel serves public files
-      // before redirects. AVISO-PRIVACIDAD-NWL.pdf there was a one-page link index, not a notice.
-      { source: '/images/Aviso de privacidad/AVISO-PRIVACIDAD-JURIQUILLA.pdf', destination: '/padres/juriquilla/AVISO-PRIVACIDAD-JURIQUILLA.pdf', permanent: false },
-      { source: '/images/Aviso de privacidad/AVISO-PRIVACIDAD-MILENIO.pdf', destination: '/padres/milenio/AVISO-PRIVACIDAD-MILENIO.pdf', permanent: false },
-      { source: '/images/Aviso de privacidad/AVISO-PRIVACIDAD-ZIBATA.pdf', destination: '/padres/zibata/AVISO-PRIVACIDAD-NWL.pdf', permanent: false },
-      { source: '/images/Aviso de privacidad/AVISO-PRIVACIDAD-CORREGIDORA.pdf', destination: '/padres/corregidora/AVISO-PRIVACIDAD-CORREGIDORA.pdf', permanent: false },
-      { source: '/images/Aviso de privacidad/AVISO-PRIVACIDAD-SAN-MIGUEL.pdf', destination: '/padres/san-miguel/AVISO-PRIVACIDAD-SAN-MIGUEL.pdf', permanent: false },
-      { source: '/images/Aviso de privacidad/AVISO-PRIVACIDAD-NWL.pdf', destination: '/aviso-de-privacidad', permanent: false },
+      // before redirects; :dir matches the folder name whatever the encoding of its spaces. AVISO-PRIVACIDAD-NWL.pdf there was a one-page link index, not a notice.
+      { source: '/images/:dir/AVISO-PRIVACIDAD-JURIQUILLA.pdf', destination: '/padres/juriquilla/AVISO-PRIVACIDAD-JURIQUILLA.pdf', permanent: false },
+      { source: '/images/:dir/AVISO-PRIVACIDAD-MILENIO.pdf', destination: '/padres/milenio/AVISO-PRIVACIDAD-MILENIO.pdf', permanent: false },
+      { source: '/images/:dir/AVISO-PRIVACIDAD-ZIBATA.pdf', destination: '/padres/zibata/AVISO-PRIVACIDAD-NWL.pdf', permanent: false },
+      { source: '/images/:dir/AVISO-PRIVACIDAD-CORREGIDORA.pdf', destination: '/padres/corregidora/AVISO-PRIVACIDAD-CORREGIDORA.pdf', permanent: false },
+      { source: '/images/:dir/AVISO-PRIVACIDAD-SAN-MIGUEL.pdf', destination: '/padres/san-miguel/AVISO-PRIVACIDAD-SAN-MIGUEL.pdf', permanent: false },
+      { source: '/images/:dir/AVISO-PRIVACIDAD-NWL.pdf', destination: '/aviso-de-privacidad', permanent: false },
 
       // ── Old nwl.com.mx level pages ──
       { source: '/nwl-nivel-maternal', destination: '/maternal', permanent: true },
