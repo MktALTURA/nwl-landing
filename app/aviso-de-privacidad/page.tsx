@@ -7,7 +7,8 @@ import { SITE_URL } from '@/lib/seo';
  *
  * Each campus is its own data controller with its own notice, so the footer
  * can't point at a single PDF. Entity, address and ARCO email are copied from
- * the V2 notices (07 Oct 2026); update them here whenever a notice changes.
+ * the campus notices (Dec 2026 version); update them here whenever a notice changes.
+ * Each campus also publishes its Check Emocional informed-consent letter (blank form to sign).
  */
 const CAMPUS_NOTICES = [
   {
@@ -16,6 +17,7 @@ const CAMPUS_NOTICES = [
     address: 'Anillo Vial II Fray Junípero Serra 20001, Ejido San Pablo, C.P. 76127, Querétaro, Qro.',
     email: 'direccion.juriquilla@colegionwl.edu.mx',
     pdf: '/padres/juriquilla/AVISO-PRIVACIDAD-JURIQUILLA.pdf',
+    carta: '/padres/juriquilla/CARTA-CONSENTIMIENTO-CHECK-EMOCIONAL-JURIQUILLA.pdf',
   },
   {
     campus: 'Milenio',
@@ -23,6 +25,7 @@ const CAMPUS_NOTICES = [
     address: 'Cerrada Panorámica 6, Col. Miranda, Distrito Piamonte, C.P. 76240, El Marqués, Qro.',
     email: 'direccion.milenio@colegionwl.edu.mx',
     pdf: '/padres/milenio/AVISO-PRIVACIDAD-MILENIO.pdf',
+    carta: '/padres/milenio/CARTA-CONSENTIMIENTO-CHECK-EMOCIONAL-MILENIO.pdf',
   },
   {
     campus: 'Zibatá',
@@ -30,6 +33,7 @@ const CAMPUS_NOTICES = [
     address: 'Av. Paseo de las Pitahayas 39-B, Fracc. Zibatá, C.P. 76278, El Marqués, Qro.',
     email: 'direccion.zibata@colegionwl.edu.mx',
     pdf: '/padres/zibata/AVISO-PRIVACIDAD-NWL.pdf',
+    carta: '/padres/zibata/CARTA-CONSENTIMIENTO-CHECK-EMOCIONAL-ZIBATA.pdf',
   },
   {
     campus: 'Corregidora',
@@ -37,6 +41,7 @@ const CAMPUS_NOTICES = [
     address: 'Libramiento Sur Poniente km 7+500, Los Olvera, Ejido la Negreta, Corregidora, Qro.',
     email: 'direccion.corregidora@colegionwl.edu.mx',
     pdf: '/padres/corregidora/AVISO-PRIVACIDAD-CORREGIDORA.pdf',
+    carta: '/padres/corregidora/CARTA-CONSENTIMIENTO-CHECK-EMOCIONAL-CORREGIDORA.pdf',
   },
   {
     campus: 'San Miguel de Allende',
@@ -44,6 +49,7 @@ const CAMPUS_NOTICES = [
     address: 'Carretera San Miguel de Allende – Querétaro km 1.2, San José de la Posta, C.P. 37780, San Miguel de Allende, Gto.',
     email: 'direccion.sanmiguel@colegionwl.edu.mx',
     pdf: '/padres/san-miguel/AVISO-PRIVACIDAD-SAN-MIGUEL.pdf',
+    carta: '/padres/san-miguel/CARTA-CONSENTIMIENTO-CHECK-EMOCIONAL-SAN-MIGUEL.pdf',
   },
 ];
 
@@ -85,14 +91,24 @@ export default function AvisoDePrivacidadPage() {
                   Derechos ARCO:{' '}
                   <a href={`mailto:${c.email}`} className="text-gold-600 underline break-all">{c.email}</a>
                 </p>
-                <a
-                  href={c.pdf}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-4 inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-gold-600 underline"
-                >
-                  Ver aviso de privacidad (PDF)
-                </a>
+                <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+                  <a
+                    href={c.pdf}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-gold-600 underline"
+                  >
+                    Ver aviso de privacidad (PDF)
+                  </a>
+                  <a
+                    href={c.carta}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-gold-600 underline"
+                  >
+                    Carta de consentimiento — Check Emocional (PDF)
+                  </a>
+                </div>
               </li>
             ))}
           </ul>
