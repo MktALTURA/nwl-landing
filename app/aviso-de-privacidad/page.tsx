@@ -91,7 +91,7 @@ export default function AvisoDePrivacidadPage() {
                   Derechos ARCO:{' '}
                   <a href={`mailto:${c.email}`} className="text-gold-600 underline break-all">{c.email}</a>
                 </p>
-                <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+                <div className="mt-4 flex flex-col items-start gap-y-3">
                   <a
                     href={c.pdf}
                     target="_blank"
